@@ -31,7 +31,7 @@
   <img src="./assets/live-light.svg" alt="0 day streak, 0 contributions in 7 days" width="100%" />
 </picture>
 
-<p align="center">Currently working on <b><a href="https://github.com/Fuutu-company/fuutu-stack">Fuutu-company/fuutu-stack</a></b></p>
+<p align="center">Currently working on <b><a href="https://fuutu.com">Fuutu Stack</a></b></p>
 <p align="center"><sub>Recently merged</sub><br><a href="https://github.com/Fuutu-company/fuutu-stack/pull/85">feat(agents): agent workflow v2 — machine-enforced rules, close-work, fresh-context reviewer</a> <sub>Fuutu-company/fuutu-stack</sub></p>
 <p align="center"><sub>Updated 30 Dec 2026</sub></p>
 <!-- LIVE:END -->
